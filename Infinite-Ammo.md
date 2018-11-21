@@ -6,3 +6,5 @@ Once you find the ammo value you could freeze this value or type in a much large
 * sub = subtract
 * inc = increase
 * dec = decrease
+
+* hud = Heads Up Display. The values shown on screen.
