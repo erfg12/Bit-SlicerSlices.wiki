@@ -16,3 +16,5 @@ So after finding the address to the health value, "right click > Find what write
 
 * jnz = jump to another section if not zero
 * jz = jump to another section if zero
+
+It's possible that one of the instructions that are accessing your health could be a health check to see if you're below 0. If you reverse this you can stop the death function from triggering. Or, if you nop out the mov damage to health you might prevent damage variables being sent to your current health variable, thus creating a god mode cheat as well.
