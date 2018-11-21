@@ -1,6 +1,6 @@
 ## Scanning for Unknown Values
 
-If you have a health bar that does not have a number represented this would be a common unknown value to find. Sometimes you can get lucky and these health bars are represented as "100 = full HP and 0 = dead". But, this is not always the case. If you're familiar with find unknown values in Cheat Engine, you will need to forget that method and learn this newer method as it works very different. 
+If you're familiar with find unknown values in Cheat Engine, you will need to forget that method and learn this newer method as it works very different. 
 
 There is a bucket icon in Bit-Slicer and it's used to store in-game values. It sometimes can look empty and sometimes full. This difference in the icon does not matter (maybe it used to?). When you click on the bucket icon and store your in-game values, the text "$StoredValue" will appear in the text box. __Do not delete this!__ This represents your stored in-game values.
 
