@@ -17,4 +17,6 @@ Once your results reach less than ~15 I would start looking at the values and se
 
 ## Manually Searching for Unknown Values
 
-Sometimes games will have another numerical value stat like ammo, for example, that can help us find other unknown values. For example, if you find your [ammo value](https://github.com/erfg12/Bit-SlicerSlices/wiki/Infinite-Ammo) and "Show in memory viewer", then get injured in the game, you might see some nearby bytes changing when you get hit. This is because sometimes some games store all the character's stats in 1 structure. If this is true, we can now select our changing bytes that are possibly our health value and add the address to our slice and label it as such. This can be repeated for finding other unknown character stat values like mana, stamina, character's x y and z positions, run speed, etc.
+Sometimes games will have another numerical value stat like ammo, for example, that can help us find other unknown values. For example, if you find your [ammo value](https://github.com/erfg12/Bit-SlicerSlices/wiki/Infinite-Ammo) and "Show in memory viewer", then get injured in the game, you might see some nearby bytes changing when you get hit. 
+
+This is because sometimes some games store all the character's stats in 1 structure. If this is true, we can now select our changing bytes that are possibly our health value and add the address to our slice and label it as such. This can be repeated for finding other unknown character stat values like mana, stamina, character's x y and z positions, run speed, etc.
