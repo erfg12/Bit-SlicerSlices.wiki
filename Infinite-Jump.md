@@ -1,6 +1,6 @@
 Infinite jumping cheat in games can be easy to make because of how the jumping mechanics in a game are programmed.
 
-Typically when a character is allowed to jump is only when your character is standing on the ground. In a game, the "StandingOnGround" flag is set by a boolean.
+Typically when a character is allowed to jump, it is only when your character is standing on the ground. In a game, the "StandingOnGround" flag is set by a boolean.
 
 * 1 = character is on the ground, and can jump (StandingOnGround = true)
 * 0 = character is in the air, and cannot jump (StandingOnGround = false)
